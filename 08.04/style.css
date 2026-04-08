@@ -1,0 +1,106 @@
+
+/* exercicio 2 */
+/*
+.box {
+  width: 200px;
+  height: 100px;
+  background: red;
+}
+*/
+
+/* exercicio 3 */
+/*
+.box {
+  width: 200px;
+  background: blue;
+}
+*/
+
+/* exercicio 4 */
+/*
+.box {
+  display: inline-block;
+  width: 200px;
+  background: green;
+}
+*/
+
+/* exercicio 5 */
+/*
+.box {
+  width: 100px;
+  height: 100px;
+  background: orange;
+  display: inline-block;
+}
+*/
+
+/* exercicio 6 */
+/*
+.block {
+  display: block;
+  width: 150px;
+  height: 80px;
+  background: gray;
+}
+
+.inline {
+  display: inline;
+  width: 150px;
+  height: 80px;
+  background: gray;
+}
+
+.inline-block {
+  display: inline-block;
+  width: 150px;
+  height: 80px;
+  background: gray;
+}
+*/
+/* exercicio 7 */
+/*
+.box {
+  width: 100px;
+  height: 100px;
+  background: red;
+}
+  .box {
+  display: none;
+}
+
+*/
+
+/* exercicio 8 */
+/*
+a {
+  display: inline-block;
+  margin-right: 15px;
+  background: gray;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+*/
+
+/* exercicio 9 */
+/*
+a {
+  display: inline-block;
+  width: 200px;
+  background: gray;
+}
+*/
+
+/* exercicio 10 */
+/*
+.card {
+  width: 250px;
+  padding: 20px;
+  border: 1px solid black;
+}
+
+button {
+  display: inline-block;
+  width: 100px;
+}   */
